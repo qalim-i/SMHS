@@ -1,0 +1,60 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Sensitive files / secrets
+# Environment files
+.env
+.env.*
+!.env.example
+.env.local
+
+# Secrets / private keys / certificates
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+
+# Package manager / credential helpers
+.npmrc
+.yarnrc
+.yarnrc.yml
+.pnpm-debug.log*
+.git-credentials
+
+# Cloud / service credentials
+.aws/
+credentials.json
+google-services.json
+service-account-*.json
+
+# Misc sensitive
+.secret*
+secrets.json
+
+# Coverage and build output
+coverage/
+build/
+/.cache
